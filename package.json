@@ -1,0 +1,3 @@
+{
+  "name":"mijiko-optical-atlas","private":true,"type":"module","scripts":{"fetch":"node scripts/fetch.mjs","analyze":"node scripts/prepare.mjs","start":"node scripts/serve.mjs","render":"node scripts/render.mjs"},"devDependencies":{"playwright-core":"1.65.1"}
+}

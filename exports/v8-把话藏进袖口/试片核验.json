@@ -1,0 +1,36 @@
+{
+  "source_seconds": [
+    177.54,
+    217.54
+  ],
+  "duration": 40.0,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "frames": 2400,
+  "full_decode": "ok",
+  "timeline_cues": 63,
+  "excerpt_cues": 15,
+  "last_subtitle_off": 216.5,
+  "audio_correlation_min": 0.997744,
+  "audio_aac_packet_sha256": "9095e7df76698ab5559739f5a278fa45b877a94de23689956c827b50daac8dd5",
+  "subtitle_pixel_counts": {
+    "0.65": 7674,
+    "2.85": 7565,
+    "24.0": 7710,
+    "29.1": 8821,
+    "32.6": 0,
+    "33.54": 0,
+    "34.77": 10308,
+    "39.5": 0
+  },
+  "acting_checks": {
+    "decoded_eye_patch_p995": 31.0,
+    "eye_ink_4.7": 4386,
+    "eye_ink_4.84": 1311
+  },
+  "image_requests_original_production": 5,
+  "movie_sha256": "550713d51da92d9b02566c7e7d893602283247455933ba5415a00a6700bc88b7"
+}

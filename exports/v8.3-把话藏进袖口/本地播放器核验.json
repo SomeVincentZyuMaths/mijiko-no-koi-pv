@@ -1,0 +1,25 @@
+{
+  "scheme": "file:",
+  "browser": "Chrome",
+  "full_played": true,
+  "full_seconds": 263.716016,
+  "reel_played": true,
+  "reel_seconds": 22.6,
+  "fragment_reel": true,
+  "kept_playing_on_switch": true,
+  "paused_seek_returned_to_full": true,
+  "seek_times": [
+    31.18,
+    63.35,
+    112.23,
+    168.93,
+    232.15
+  ],
+  "chapter_count": 26,
+  "gallery_loaded": true,
+  "png_links": 5,
+  "viewport": 390,
+  "horizontal_overflow": false,
+  "external_requests": 0,
+  "page_errors": 0
+}

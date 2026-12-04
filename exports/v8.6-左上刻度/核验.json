@@ -1,0 +1,47 @@
+{
+  "frames": 15823,
+  "audio_seconds": 263.704,
+  "chapters": [
+    [
+      0,
+      "Intro"
+    ],
+    [
+      31.18,
+      "Verse 1"
+    ],
+    [
+      57.63,
+      "Chorus 1"
+    ],
+    [
+      88.164,
+      "Interlude"
+    ],
+    [
+      106.57,
+      "Verse 2"
+    ],
+    [
+      133.6,
+      "Bridge"
+    ],
+    [
+      156.74,
+      "Chorus 2"
+    ],
+    [
+      180.24,
+      "Final Chorus"
+    ],
+    [
+      204.08,
+      "Reprise"
+    ],
+    [
+      217.54,
+      "Outro"
+    ]
+  ],
+  "audio_hash": "SHA256=d40abd96eb38ed5eadd236242c9bfe753a1da244c7c5c760d6a99015a87a5a9f"
+}

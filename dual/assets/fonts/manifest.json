@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Title4.ttf",
+    "weight": 800,
+    "sha256": "2975adaf8682122b998df751b567d490c1b129833b4a97291694a0645c239dad",
+    "glyphCoverage": 101
+  },
+  {
+    "file": "JP4.ttf",
+    "weight": 650,
+    "sha256": "08243b2eebb8bb494fa16e6746ab91b84884fea1edc2507f46b7c136d657af4c",
+    "glyphCoverage": 342
+  },
+  {
+    "file": "JP5.ttf",
+    "weight": 565,
+    "sha256": "8738e9fd401acd0662a0a86beca546cc5cf8367ccafe390936f22d3584dbbc2a",
+    "glyphCoverage": 342
+  },
+  {
+    "file": "Title5.ttf",
+    "weight": 680,
+    "sha256": "f8d3287ed0485a1a74b53375bcaa0d5bbf6239d67b1376320e09450844d16976",
+    "glyphCoverage": 174
+  },
+  {
+    "file": "SC4.ttf",
+    "weight": 620,
+    "sha256": "516540851006aecd89ad0b63e31c3a02ba98a26a29e589bf48e2565b169b2c07",
+    "glyphCoverage": 419
+  },
+  {
+    "file": "SC5.ttf",
+    "weight": 580,
+    "sha256": "2865066d5a2fe340a917efa306fecb70e56e950e257e80c370b66b28ef8ba114",
+    "glyphCoverage": 419
+  }
+]

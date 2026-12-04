@@ -1,0 +1,26 @@
+{
+  "scheme": "file:",
+  "browser": "Chrome",
+  "full_played": true,
+  "full_seconds": 263.716016,
+  "comparison_played": true,
+  "comparison_seconds": 26.35,
+  "mutual_pause": true,
+  "chapters": 22,
+  "seek_times": [
+    45.55,
+    48.55,
+    60.44,
+    85.904,
+    133.6,
+    156.74,
+    190.71,
+    217.54
+  ],
+  "gallery_loaded": true,
+  "raw_art_links": 5,
+  "mobile_viewport": 390,
+  "mobile_horizontal_overflow": false,
+  "external_requests": 0,
+  "page_errors": 0
+}

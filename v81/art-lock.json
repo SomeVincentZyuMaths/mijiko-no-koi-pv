@@ -1,0 +1,257 @@
+{
+  "model": "gpt-image-2",
+  "limit": 50,
+  "attempts": [
+    {
+      "slot": 1,
+      "shot": "seats",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "08-bench.png",
+      "prompt_sha256": "40575f0dc8ec90e2eab4742fa5714aff6ff4ae16ab7b691a28985cfebab76192",
+      "seconds": 41.3,
+      "selected": true,
+      "png_sha256": "c8b4054cf7c2955f8bd06a3ed57160bf183051200d8615ffb70899408a713f59"
+    },
+    {
+      "slot": 2,
+      "shot": "stride",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "07-threshold.png",
+      "prompt_sha256": "790dcb5a7c5ad9dba89355afb41ee41f9d9f738cebc0dee0a31ca09c9e91fb99",
+      "seconds": 37.3,
+      "selected": true,
+      "png_sha256": "f93582d28a0764c4b4d9362759c8d7d4f39af8ccbd1e8e2e859f64c420732778"
+    },
+    {
+      "slot": 3,
+      "shot": "enter",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "07-threshold.png",
+      "prompt_sha256": "bb5189326ed237930c7eb118d9b95779628eedc643921628a1bb435704781187",
+      "seconds": 32.7,
+      "selected": false,
+      "png_sha256": "b4ef214e13c5c34395de4e66667254078c4ed94eda597a0e7869b727df739820"
+    },
+    {
+      "slot": 4,
+      "shot": "focus",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "11-measure.png",
+      "prompt_sha256": "fd8c8037fdb4248caf9c63ef325bbffab1768502186c92a576cc10861c066e17",
+      "seconds": 46.3,
+      "selected": true,
+      "png_sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c"
+    },
+    {
+      "slot": 5,
+      "shot": "reverse",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "26-lean.png",
+      "prompt_sha256": "97e350c65ce8f2bf1fe773f34ce45fa9f380460247ae63f7eab692aa1d989fde",
+      "seconds": 33.6,
+      "selected": false,
+      "png_sha256": "24666cc656b98bef1f9320023247f9816fabbcf05c64448c739f6dee2e902532"
+    },
+    {
+      "slot": 6,
+      "shot": "book",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "08-bench.png",
+      "prompt_sha256": "94b81e9a08678e0248dcc6df58bffab244b81161bed177429ba02af7ac4bb84a",
+      "seconds": 43.4,
+      "selected": true,
+      "png_sha256": "310127674f1c536caaf2a150d1c59660f1905ba233a17633778c978d5036ee88"
+    },
+    {
+      "slot": 7,
+      "shot": "scar",
+      "sent": true,
+      "status": "ConnectError",
+      "result": "no image",
+      "reference": "08-bench.png",
+      "prompt_sha256": "16b8c71bebe8c383d5f43311133677948208f4e8c382eccda7e4255e4befe964",
+      "seconds": 6.3,
+      "selected": false
+    },
+    {
+      "slot": 8,
+      "shot": "scuff",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "02-stride.png",
+      "prompt_sha256": "2c73700f62a9c5b019cf5c5a08fa3f18184ad7218f617c36fda1d0039e084723",
+      "seconds": 63.6,
+      "selected": true,
+      "png_sha256": "1c4498ecf2258c29f7225cf325fcbc547c8babd7da6b1132d98d38deb2bf2491"
+    },
+    {
+      "slot": 9,
+      "shot": "leave",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "03-enter.png",
+      "prompt_sha256": "ad3b1ea0ed4d1eda73381a414e9e777695501bd907f5f40fce9fdd31354e792b",
+      "seconds": 56.4,
+      "selected": true,
+      "png_sha256": "2c7a66e5d55dde4e0c7a172a2bd098eeeed04e5bc10020681401cce5fa7ece1a"
+    },
+    {
+      "slot": 10,
+      "shot": "returned",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "01-seats.png",
+      "prompt_sha256": "ffc2977f74959a53d4d94b02884c0b8fbffe046d67b70c3304719add44747b17",
+      "seconds": 60.2,
+      "selected": true,
+      "png_sha256": "1dbd00d79c6737487cb8db659c0f62c8dcf7f31957e4afe87c265cce0f4d6d5e"
+    },
+    {
+      "slot": 11,
+      "shot": "scar",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "08-bench.png",
+      "prompt_sha256": "16b8c71bebe8c383d5f43311133677948208f4e8c382eccda7e4255e4befe964",
+      "seconds": 25.4,
+      "selected": false,
+      "png_sha256": "bc69f8d887a24b20b859f5a727567cc9a74c4b02db5156d3fdf05fbc592d1d5e"
+    },
+    {
+      "slot": 12,
+      "shot": "reverse",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "26-lean.png",
+      "prompt_sha256": "f560cfa996c5297fa18867a00d86422351bb6359253842e91dcff76364e337ca",
+      "seconds": 28.7,
+      "selected": true,
+      "png_sha256": "db08d6568bb595069e9c72ebbbe8642486f6cfff55c472f8934ba165d5d9b373"
+    },
+    {
+      "slot": 13,
+      "shot": "scar",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "08-bench.png",
+      "prompt_sha256": "96f883b36544585edf226a013614d98ec358f473097ba3d5f0312a3190a2230c",
+      "seconds": 23.8,
+      "selected": true,
+      "png_sha256": "330d970dc190e126a6e7d2d8de6516af9d0f46c7317664ab4733a1dc55340e34"
+    },
+    {
+      "slot": 14,
+      "shot": "enter",
+      "sent": true,
+      "status": "200",
+      "result": "returned PNG",
+      "reference": "07-threshold.png",
+      "prompt_sha256": "d1c322a954dd7bfb2d4a8683bc0883bbbcf0e9d2c5abe723306aa19e707f73e4",
+      "seconds": 32.7,
+      "selected": true,
+      "png_sha256": "e0a327e5db78a71958bfcccda6faff529e57451e2651a8993fa1e3ea3fe4c767"
+    }
+  ],
+  "selected": {
+    "focus": {
+      "slot": 4,
+      "sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "enter": {
+      "slot": 14,
+      "sha256": "e0a327e5db78a71958bfcccda6faff529e57451e2651a8993fa1e3ea3fe4c767",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "reverse": {
+      "slot": 12,
+      "sha256": "db08d6568bb595069e9c72ebbbe8642486f6cfff55c472f8934ba165d5d9b373",
+      "size": [
+        1782,
+        883
+      ]
+    },
+    "book": {
+      "slot": 6,
+      "sha256": "310127674f1c536caaf2a150d1c59660f1905ba233a17633778c978d5036ee88",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "seats": {
+      "slot": 1,
+      "sha256": "c8b4054cf7c2955f8bd06a3ed57160bf183051200d8615ffb70899408a713f59",
+      "size": [
+        1422,
+        1106
+      ]
+    },
+    "scar": {
+      "slot": 13,
+      "sha256": "330d970dc190e126a6e7d2d8de6516af9d0f46c7317664ab4733a1dc55340e34",
+      "size": [
+        1422,
+        1106
+      ]
+    },
+    "stride": {
+      "slot": 2,
+      "sha256": "f93582d28a0764c4b4d9362759c8d7d4f39af8ccbd1e8e2e859f64c420732778",
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    "scuff": {
+      "slot": 8,
+      "sha256": "1c4498ecf2258c29f7225cf325fcbc547c8babd7da6b1132d98d38deb2bf2491",
+      "size": [
+        1535,
+        1024
+      ]
+    },
+    "leave": {
+      "slot": 9,
+      "sha256": "2c7a66e5d55dde4e0c7a172a2bd098eeeed04e5bc10020681401cce5fa7ece1a",
+      "size": [
+        776,
+        2025
+      ]
+    },
+    "returned": {
+      "slot": 10,
+      "sha256": "1dbd00d79c6737487cb8db659c0f62c8dcf7f31957e4afe87c265cce0f4d6d5e",
+      "size": [
+        1422,
+        1106
+      ]
+    }
+  },
+  "dispatches": 14,
+  "returned": 13
+}

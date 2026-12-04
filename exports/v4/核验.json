@@ -1,0 +1,88 @@
+{
+  "edition": 4,
+  "film": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "frames": 14640,
+    "videoSeconds": 244.0,
+    "audioSeconds": 244.0,
+    "audioRate": 48000,
+    "bytes": 752813940,
+    "chapters": 7
+  },
+  "teaser": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "frames": 1680,
+    "videoSeconds": 28.0,
+    "audioSeconds": 28.0,
+    "audioRate": 48000,
+    "bytes": 90916350,
+    "chapters": 1
+  },
+  "720p": {
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "frames": 1680,
+    "videoSeconds": 28.0,
+    "audioSeconds": 28.0,
+    "audioRate": 48000,
+    "bytes": 16791666,
+    "chapters": 1
+  },
+  "cameraShots": 40,
+  "fontCoverage": {
+    "j:JP4": 198,
+    "c:SC4": 291,
+    "r:pal": 24,
+    "r:JP4": 4
+  },
+  "cues": 62,
+  "groups": 167,
+  "masterBurnedLaneChecks": 501,
+  "masterActiveSpans": 523,
+  "masterNeutralSpans": 963,
+  "quietChecks": 4,
+  "previewBurnedLaneChecks": 102,
+  "audioCorrelation": {
+    "full@0.35": 0.99659,
+    "full@65.0": 0.99595,
+    "full@148.5": 0.99608,
+    "full@225.0": 0.99704,
+    "teaser@0.2": 0.99751,
+    "teaser@9.2": 0.99596,
+    "720@18.6": 0.99682
+  },
+  "timing": "Japanese kana CTC + local recording + semantic Chinese spans; not official word times",
+  "720pFontPx": {
+    "Chinese": 24.0,
+    "romanization": 20.666666666666668
+  },
+  "splitCue01m05s": {
+    "onsets": [
+      65.15,
+      65.448,
+      65.908
+    ],
+    "mappedCN": [
+      [
+        "你的"
+      ],
+      [
+        "姓名也"
+      ],
+      [
+        "可连",
+        "不得而知"
+      ]
+    ]
+  },
+  "previewVsMasterRGBMeanAbsDiff": [
+    0.578,
+    0.569,
+    0.858
+  ]
+}

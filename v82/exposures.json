@@ -1,0 +1,44 @@
+{
+  "model": "gpt-image-2",
+  "limit": 25,
+  "shared": "New original hand-inked animation exposure; the attached production drawing is our own film continuity reference, not a published illustration to copy. Feathery graphite blue-grey line with occasional dark anchor stroke, warm ivory and pale celadon flat opaque washes and one shadow. Quiet slightly imperfect children’s science-room drawing; NO type, labels, numbers, signatures, borders, multiple panels, insects, fish or bubbles. One isolated broad irregular narrative cel on a perfectly flat dusty salmon (#D6A6A3) outside matte for later removal. No gradient or shadow on matte. Give the outside contour breathing room, not a rectangular postcard. Width 3:2; no black corner vignette or giant fisheye. Draw recognizable objects economically; a few meaningful lines, not photorealism.",
+  "shots": [
+    {
+      "id": "arch",
+      "name": "玻片上的旧理科室",
+      "start": 48.55,
+      "end": 51.55,
+      "ref": "bench",
+      "prompt": "No people. Extremely low eyeline, on the edge of a microscope slide on the school bench. In the lower foreground one long thin celadon glass rim (the tabletop horizon). Up VERY close on the RIGHT a recognizable old cream microscope: curved C-shaped arm towers over us like an arch, visible objective and focus knob in profile. Through its negative space in the upper left of this little set island, one small sunlit mullioned wooden sash window establishes the old lab. Incredible difference of SCALE, not an illustration seen from above. Keep the set anchored to a thin elliptical worktop silhouette, no rectangle or floor."
+    },
+    {
+      "id": "pane",
+      "name": "落钟震动了窗的倒影",
+      "start": 133.6,
+      "end": 139.1,
+      "ref": "reverse",
+      "prompt": "No girl, eye, sleeve or clock. Surface-level closeup of one recognizable four-pane old school window standing upright in warm daylight above the shallow pale green water. Use the attached composition only for the waterline and fine ink. Draw a clearly rooted CREAM WINDOW FRAME with a thick centre cross above a long, nearly horizontal, shallow celadon meniscus at 62 percent image height. BELOW the line the same crossing mullions appear UPSIDE DOWN as a shorter, slightly curved reflection in the small sliver of water. Align the central mullion with its reflection; leave both crisply readable. A narrow piece of the wooden windowsill and one small lab bottle are enough to ground the scale. Calm reference exposure, no drawn ripples (we animate disturbance). No person, typography, dangling things, globe or panels."
+    },
+    {
+      "id": "lid",
+      "name": "隔着物镜的第二次对视",
+      "start": 156.74,
+      "end": 159.67,
+      "ref": "reverse",
+      "prompt": "A different shot of this same pale-mint-haired girl, not the original frontal staring eye. We are very small, looking slightly UP and diagonally at her through the pale slate rim of an old microscope objective at the lower left. Close on the lower lid of ONE DOWNCAST blue-grey eye and a little warm cheek, 3 loose pale mint strands, brow cropped off. That softly pinched lid carries a narrow water highlight, not a tear falling, not a sparkling glamour eye. The cylindrical dark lip of the objective cuts a gentle crescent across one side, and the lower rim of the droplet offsets a small reflection. More three-quarter profile and negative space than the reference; place the eye a little right of centre. Make an organic low wide vignette not a framing rectangle."
+    },
+    {
+      "id": "threshold",
+      "name": "袖口撤去，门还亮着",
+      "start": 217.54,
+      "end": 222.2,
+      "ref": "bench",
+      "prompt": "Object-only reverse angle from a droplet on the science table looking towards the old classroom exit. NO girl, NO hand or sleeve. View is very low and intimate. A single slightly AJAR narrow ivory-painted wooden door at right-of-centre in the distance; visible small brass lever and a SLIM WARM STRIP OF LIGHT in the aperture. Readable small upright door from its frame all the way to the threshold. In the foreground a gently curved celadon glass-slide/water lip and only two graphite lines for table edge, reflecting part of the vertical light stripe. Little else. One irregular island of ink against flat rose matte, not a complete boxed-in interior. We will composite the sleeve separately."
+    }
+  ],
+  "motion": {
+    "id": "cuff",
+    "ref": "reverse",
+    "prompt": "Separate FOREGROUND character cel only. A single very close light seafoam oversized school cardigan sleeve and its broad rib-knit cuff in side profile. The cuff opening and the little folded tips of two relaxed ivory fingers at the LEFT end of the sleeve; the forearm runs almost horizontally off toward the RIGHT. Sweeping fabric folds, ribbing perpendicular to the rim, natural anatomy, not a glove or disembodied closed fist. A resting pose, no other body parts, watch, background, water, hand holding anything or objects. Fully isolated, allow the right arm to terminate in a flat cropped section at the RIGHT which will be put past the frame edge. Low, wide, flattened silhouette, like a quiet shore from the droplet; do NOT draw a face or eye."
+  }
+}

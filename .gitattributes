@@ -1,0 +1,13 @@
+* text=auto
+*.md text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.glsl text eol=lf
+*.vert text eol=lf
+*.frag text eol=lf
+*.mp4 binary
+*.jpg binary
+*.png binary

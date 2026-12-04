@@ -1,0 +1,38 @@
+import {W,H,PI,TAU,cl,mix,sm,rnd,shape,line,sky,grad,col,paperFish,motes} from './paint.js';
+// Camera in centimetres. Polygon clipping before perspective divide permits travelling underneath the desks.
+function camera(c){const [x,y,z,tx,ty,tz,f,roll]=c, yaw=Math.atan2(tx-x,tz-z),pitch=Math.atan2(ty-y,Math.hypot(tx-x,tz-z));const sy=Math.sin(yaw),cy=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch),cr=Math.cos(roll),sr=Math.sin(roll);
+const view=([X,Y,Z])=>{let dx=X-x,dy=Y-y,dz=Z-z,v=sy*dx+cy*dz;return [cy*dx-sy*dz,cp*dy-sp*v,sp*dy+cp*v]};const screen=([X,Y,Z])=>[800+f*(X*cr+Y*sr)/Z,445+f*(X*sr-Y*cr)/Z];
+function clip(vs){let result=[],prev=vs.at(-1);for(let p of vs){if((prev[2]>=11)!==(p[2]>=11)){let q=(11-prev[2])/(p[2]-prev[2]);result.push([mix(prev[0],p[0],q),mix(prev[1],p[1],q),11])}if(p[2]>=11)result.push(p);prev=p}return result}
+return {view,screen,poly:pts=>clip(pts.map(view)).map(screen),seg:(a,b)=>{let v=view(a),w=view(b);if(v[2]<11&&w[2]<11)return [];if(v[2]<11||w[2]<11){const q=(11-v[2])/(w[2]-v[2]),m=[mix(v[0],w[0],q),mix(v[1],w[1],q),11];if(v[2]<11)v=m;else w=m}return [screen(v),screen(w)]}}}
+const shots={wide:[[-165,117,-200,32,140,645,796,-.028],[5,128,-29,103,130,620,844,.011]],low:[[-95,32,6,21,68,560,765,-.077],[-25,51,258,65,154,722,860,.032]],side:[[-185,159,239,295,135,610,770,.050],[-117,141,387,362,154,616,825,-.024]],fall:[[18,236,-28,90,99,550,855,-.095],[-36,94,120,124,159,587,787,.035]],empty:[[-212,154,-65,157,126,700,780,.018],[-204,155,6,182,123,710,830,-.003]],rush:[[-88,43,-60,73,85,510,720,-.049],[23,76,358,174,127,709,814,.052]]};
+export function room(g,P,t,u,mode='wide'){let pair=shots[mode],e=sm(u),c=pair[0].map((x,i)=>mix(x,pair[1][i], e));c[0]+=4*Math.sin(t*.34);c[1]+=2.6*Math.sin(t*.53);const C=camera(c);sky(g,P,t,-(c[3]-c[0])*.11,(c[4]-c[1])*.19);const poly=(pts,fill)=>{const v=C.poly(pts);if(v.length>=3)shape(g,v,fill)},seg=(a,b,co,w)=>line(g,C.seg(a,b),co,w),wallX=(x,y1,y2,z1,z2,co)=>poly([[x,y1,z1],[x,y2,z1],[x,y2,z2],[x,y1,z2]],co),wallZ=(z,x1,x2,y1,y2,co)=>poly([[x1,y1,z],[x2,y1,z],[x2,y2,z],[x1,y2,z]],co);
+const van='#eeecff',N=-540,F=968,L=-500,R=492,top=321;poly([[L,0,N],[R,0,N],[R,0,F],[L,0,F]],P.floor);poly([[L,top,N],[L,top,F],[R,top,F],[R,top,N]],P.ceil);
+for(let i=0;i<13;i++)seg([L+i*84,.2,N],[L+i*84,.2,F],col(P.floor,P.mid,.33),1.1);for(let i=0;i<13;i++)seg([L,.2,F-i*125],[R,.2,F-i*125],col(P.floor,P.mid,.42),1);
+// Daylight from each bay leaves trapezoids, crossed by real window mullion shadows.
+for(let z=-410;z<965;z+=172){const zz=Math.min(z+148,F);poly([[R,.7,z],[-223,.7,z-174],[-237,.7,zz-173],[R,.7,zz]],col(P.floor,P.sun,.65));poly([[R,1,z+69],[-235,1,z-103],[-236,1,z-95],[R,1,z+77]],col(P.floor,P.mid,.26));poly([[224,1,z-69],[205,1,z-76],[197,1,zz-78],[220,1,zz-69]],col(P.floor,P.mid,.16))}
+// Moving caustics: a reflection is stretched in the floor plane, never pasted to the screen.
+for(let j=0;j<62;j++){let x=-435+913*rnd(j+414),z=-150+1075*rnd(j+74),rad=9+37*rnd(j+8),pts=[];for(let m=0;m<9;m++){let ang=(m/8*1.24+.1*Math.sin(t*.44+j))*Math.PI;pts.push([x+rad*Math.cos(ang)+4*Math.sin(t*.5+j),1.8,z+rad*.39*Math.sin(ang)])}for(let m=1;m<pts.length;m++)seg(pts[m-1],pts[m],j%3===0?'#e9fcff80':'#e9fcff50',1.1)}
+wallX(L,0,top,N,F,P.wall);wallZ(F,L,R,0,top,P.wall);wallZ(F-.3,L,R,0,18,P.mid);wallX(R,0,80,N,F,P.wall);wallX(R,276,top,N,F,P.wall);
+// Blackboard, worn chalk, old speaker, clock and hanging light battens give the lens a destination.
+wallZ(F-2,-349,234,104,252,P.deep);wallZ(F-3,-344,229,109,247,col(P.deep,'#599493',.42));wallZ(F-5,-354,237,103,109,col(P.sun,P.mid,.40));wallZ(F-4,-329,-307,110,112,'#f7e6d1');for(let i=0;i<24;i++){let x=-301+rnd(i+22)*270,y=144+rnd(i+43)*81;seg([x,y,F-5],[x+5+rnd(i+5)*22,y+rnd(i+91)*4,F-5],'#d0ded94a',1.3)}
+// Fine chalk orbits, half-erased records and two pinned botanical sheets.
+for(let j=0;j<3;j++){let last;for(let m=0;m<=40;m++){let an=m/40*5.57,a=[92+Math.cos(an)*36,174+Math.sin(an)*12+Math.cos(an)*j*4,F-6];if(last)seg(last,a,'#dde7d879',1.3);last=a}}for(let j=0;j<2;j++){let x=-435+j*45;wallZ(F-4,x,x+34,145,193,col(P.sun,P.wall,.48));seg([x+16,152,F-6],[x+20,182,F-6],P.mid,1.4);for(let m=0;m<4;m++){let y=157+m*5;seg([x+17,y,F-6],[x+10-(m%2)*2,y+6,F-6],P.mid,1.3);seg([x+18,y+2,F-6],[x+26,y+6,F-6],P.mid,1.1)}}
+wallZ(F-1,309,434,1,244,P.mid);wallZ(F-2,317,426,2,235,col(P.wall,P.deep,.21));wallZ(F-3,326,415,126,218,P.pane);wallZ(F-4,368,373,126,219,P.mid);wallZ(F-5,326,415,170,174,P.mid);
+const clk=[-51,286,F-5];let pts=[];for(let i=0;i<48;i++)pts.push([clk[0]+Math.cos(i*TAU/48)*18,clk[1]+Math.sin(i*TAU/48)*18,clk[2]]);poly(pts,P.deep);poly(pts.map(([x,y,z])=>[clk[0]+(x-clk[0])*.86,clk[1]+(y-clk[1])*.86,z-1]),P.sun);seg([clk[0],clk[1],F-8],[clk[0]-9,clk[1]+4,F-8],P.deep,2);seg([clk[0],clk[1],F-8],[clk[0]+3,clk[1]+12,F-8],P.deep,1.5);
+for(let z=-420;z<F;z+=172){let b=Math.min(z+172,F);wallX(R,80,277,z,z+9,P.deep);wallX(R-.6,80,277,z+81,z+85,P.mid);wallX(R-.7,192,197,z,b,P.mid);wallX(R-.8,268,276,z,b,P.deep);wallX(R-1,78,84,z,b,P.deep);wallX(R-1.4,85,88,z,b,P.sun);
+ if(z%2===0){let v=[];for(let i=0;i<=13;i++){let a=i/13;v.push([R-4-16*Math.sin(a*PI),273,z+12+a*75])}for(let i=13;i>=0;i--){let a=i/13,s=Math.sin(t*1.4+z*.01+a*4);v.push([R-17-16*a-8*s,122+49*a+11*s,z+12+a*28])}poly(v,'#fff5e5a3')}}
+for(let z=70;z<950;z+=270)for(let x of [-235,99]){poly([[x,302,z],[x+127,302,z],[x+127,302,z+8],[x,302,z+8]],P.deep);seg([x,300,z],[x+127,300,z],P.sun,3);seg([x+10,305,z],[x+10,320,z],P.deep,1.3)}
+// Paint the furniture far to near, with depth sorting within each item, not per screen coordinate.
+const items=[];function face(pts,co){let dep=pts.reduce((s,p)=>s+C.view(p)[2],0)/pts.length;items.push([dep,pts,co])}
+function slab(x,y,z,w,d,h,topC,front,side){let x0=x-w/2,x1=x+w/2,z0=z-d/2,z1=z+d/2;face([[x0,y-h,z0],[x1,y-h,z0],[x1,y,z0],[x0,y,z0]],front);face([[x0,y-h,z1],[x1,y-h,z1],[x1,y,z1],[x0,y,z1]],front);for(let X of [x0,x1])face([[X,y-h,z0],[X,y-h,z1],[X,y,z1],[X,y,z0]],side);face([[x0,y,z0],[x0,y,z1],[x1,y,z1],[x1,y,z0]],topC)}
+function post(x,z,h,r,co){face([[x-r,1,z],[x+r,1,z],[x+r,h,z],[x-r,h,z]],co);face([[x,1,z-r],[x,1,z+r],[x,h,z+r],[x,h,z-r]],co)}
+for(let zi=0;zi<4;zi++)for(let xi=0;xi<4;xi++){const x=-354+xi*204+(zi%2)*8,z=45+zi*195+jitter(xi,zi),warm=col(P.sun,'#c87868',.35+.16*rnd(xi+zi*8));if(xi===2&&zi===2)continue;
+ const sh=[[x-55,1.6,z-24],[x+39,1.6,z-20],[x-37,1.6,z-49],[x-137,1.6,z-57]];poly(sh,col(P.floor,P.mid,.5));const metal=col(P.deep,P.mid,.30);
+ for(let X of [-40,40])for(let Z of [-20,20])post(x+X,z+Z,68,2.7,metal);slab(x,70,z,99,59,5,warm,P.mid,P.deep);slab(x,58,z+1,86,44,3,col(P.floor,P.mid,.45),metal,P.mid);
+ if((zi*3+xi)%4===1){const X=x+44,Z=z-17;face([[X-1,60,Z],[X+5,59,Z-3],[X+9,28,Z-1],[X+5,21,Z+16],[X-2,23,Z+20],[X-5,46,Z+15]],col(P.deep,'#705878',.40));face([[X-1,53,Z-1],[X+7,54,Z-1],[X+9,44,Z+5],[X+2,43,Z+6]],P.mid)}
+ let cz=z-56;for(let X of [-21,21])for(let Z of [-14,15])post(x+X,cz+Z,Z<0?59:38,2.2,metal);slab(x,39,cz,53,38,4,warm,P.mid,P.deep);slab(x,61,cz-17,53,3,14,col(warm,P.floor,.2),col(warm,P.deep,.47),P.mid);
+ if((zi+xi*2)%4===0){slab(x+9,72,z-3,33,24,1.4,'#eee3cc',P.mid,P.mid);slab(x+10,73,z-3,32,22,1,'#a0b6c3',P.mid,P.mid)}}
+items.sort((a,b)=>b[0]-a[0]);for(const [,ps,cc]of items)poly(ps,cc);
+// Light scatters through the aisle; filmed dust lives in a nearer focal plane.
+const haze=grad(g,1200,0,380,900,[[0,'#fff0d524'],[.52,'#e6f6ff0a'],[1,'#26366b23']]);g.fillStyle=haze;g.fillRect(0,0,W,H);if(mode==='rush'||mode==='low'){const p=C.view([96+28*Math.sin(t*.6),94+17*Math.sin(t*.8),c[2]+332]);if(p[2]>18){const a=C.screen(p);paperFish(g,a[0],a[1],c[6]/p[2]*.20,Math.sin(t)*.10,t)}}motes(g,t,39,P.sun,.75)}
+function jitter(x,y){return (rnd(x+y*9)-.5)*10}

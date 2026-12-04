@@ -1,0 +1,223 @@
+{
+  "model": "gpt-image-2",
+  "limit": 25,
+  "dispatches": 13,
+  "returned": 13,
+  "selection": {
+    "zero": "zero-c",
+    "name": "name-b",
+    "drop": "drop-b",
+    "listen": "listen-b",
+    "drawer": "drawer-c"
+  },
+  "attempts": [
+    {
+      "slot": 1,
+      "id": "zero",
+      "variant": "a",
+      "prompt_sha256": "dbf1bc3e349246f00b14bf71a1cdf58b91b28690d28581210ac1c7b8075a1336",
+      "ref_sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c",
+      "seconds": 48,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "1ce2a5dcf30cd66ae87c100975e8e6e148c64663055064a89237564fba636b66",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 2,
+      "id": "name",
+      "variant": "a",
+      "prompt_sha256": "cc1f52f2bfcf9a00df1022fce56d16e745fd02d00f9fb503e3e4ef8bcff506a8",
+      "ref_sha256": "310127674f1c536caaf2a150d1c59660f1905ba233a17633778c978d5036ee88",
+      "seconds": 60,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "dfdb46ff25959bb18cb26e09da903c378dffb7fd81f009bc69e72da95282c17b",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 3,
+      "id": "drop",
+      "variant": "a",
+      "prompt_sha256": "bee6f9076fb830a880367d4add0c7bbbf9f74391e531e67c8bd30938c270dca0",
+      "ref_sha256": "593d97a91382a23ce45e6248649ee29cbb94b99bccc36ae671b6d10f9810af6b",
+      "seconds": 67,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "c07390824ca7a4ec158493d3222f3501e7e483c3180fbcdd87aa4952927ae207",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 4,
+      "id": "listen",
+      "variant": "a",
+      "prompt_sha256": "d2d97da8db9894631addbf8b3fef541879934157b0fa1aceb2a3b42d159ab7f9",
+      "ref_sha256": "db08d6568bb595069e9c72ebbbe8642486f6cfff55c472f8934ba165d5d9b373",
+      "seconds": 63,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "2cc0bd2f42ffa6b286534d7e762e3faddbe0e02f70791648708706431bec7f01",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 5,
+      "id": "drawer",
+      "variant": "a",
+      "prompt_sha256": "4f7cd992314876ad0fbad56f87c3345f0f8fe8300173762cf5f293e7206df60c",
+      "ref_sha256": "1dbd00d79c6737487cb8db659c0f62c8dcf7f31957e4afe87c265cce0f4d6d5e",
+      "seconds": 55,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "07dbfd0f4f97f52a8c912ed5fcd0467c40f0aba5994f9e67df43585c80848cd8",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 6,
+      "id": "zero",
+      "variant": "b",
+      "prompt_sha256": "f40a917f1eb9cef5361394e621619577ae8629033a5739fe761068308bf9dd3f",
+      "ref_sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c",
+      "seconds": 61,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "796a70224add591d250c92cfcd5c09d5606a4daa2cab78168406bfbf7b6879ef",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 7,
+      "id": "name",
+      "variant": "b",
+      "prompt_sha256": "d8db7a28c0acd128dcc2ce0bca1e7d1472316375ac223e8090596f5327dc677f",
+      "ref_sha256": "310127674f1c536caaf2a150d1c59660f1905ba233a17633778c978d5036ee88",
+      "seconds": 54,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "24e15a63235bd4205b419bf3c068211e7c5acfc82a45ed67738d8d1d0ff56f84",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 8,
+      "id": "drop",
+      "variant": "b",
+      "prompt_sha256": "5ba80dffae744f1c9bbf8038270cd70e5de701314fcbb7ac6f36c9165a9d7365",
+      "ref_sha256": "593d97a91382a23ce45e6248649ee29cbb94b99bccc36ae671b6d10f9810af6b",
+      "seconds": 57,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "cf19a28cbf2c1be5434522eba1326c1749fc47f201261b0df9e58073286442bc",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 9,
+      "id": "listen",
+      "variant": "b",
+      "prompt_sha256": "a5adf976c96d5b453b6757d76595d4a98468422b9eec7afbdf7ea37fd7abcf4c",
+      "ref_sha256": "db08d6568bb595069e9c72ebbbe8642486f6cfff55c472f8934ba165d5d9b373",
+      "seconds": 60,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "98bfe6e0a4cfc013314f3eb1a869b809ebd6a22a300dd28a6beb2a771e1b51c5",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 10,
+      "id": "drawer",
+      "variant": "b",
+      "prompt_sha256": "a69292d2f083292e38ad308bea6d49653332908d0d329c5934aab4196da1e40e",
+      "ref_sha256": "1dbd00d79c6737487cb8db659c0f62c8dcf7f31957e4afe87c265cce0f4d6d5e",
+      "seconds": 48,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "5349792529e17d5e9c398f5faca12afc65213e5dac2a276c24da1b4d8b730927",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 11,
+      "id": "zero",
+      "variant": "c",
+      "prompt_sha256": "c3711e0c9be2c67838d8685842803baee9ec1dc4e2dad6a690054e41055875d9",
+      "ref_sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c",
+      "seconds": 50,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "522f6d289b99e85854fcecb99fe333c1c6621b41051855c736258caeeca6d3b3",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 12,
+      "id": "zero",
+      "variant": "d",
+      "prompt_sha256": "1e1ced838514ecf11d9c06a098ed01e03bb42d648a8590fb5a63ba2877d8e6fa",
+      "ref_sha256": "81a0465f6d0c1187cea5daacdc936f9b7b4080d15535869e0dcc3243ac33b49c",
+      "seconds": 34,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "08b7cf1c745ba3a8457589c94ee429a2159e26195224fab19994befdc9acef60",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slot": 13,
+      "id": "drawer",
+      "variant": "c",
+      "prompt_sha256": "c8a39dc91a65474e481878873605010281ab8ab9d24e853f9a92dc77c3f6efad",
+      "ref_sha256": "1dbd00d79c6737487cb8db659c0f62c8dcf7f31957e4afe87c265cce0f4d6d5e",
+      "seconds": 44,
+      "sent": true,
+      "code": 0,
+      "status": "returned",
+      "sha256": "8b5679ec2cb394bbc68946cd61703e020164131e5a1e3c957c71d4c596226290",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "scheme": "file",
+  "browser": "Chrome",
+  "played": true,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "duration_seconds": 263.716016,
+  "chapter_buttons": 18,
+  "art_buttons": 10,
+  "paused_seeks_checked": [
+    85.904,
+    177.54,
+    139.8,
+    232.15,
+    60.44,
+    118.22,
+    153.67,
+    222.2,
+    227.3
+  ],
+  "gallery_loaded": true,
+  "external_page_requests": 0,
+  "page_errors": 0
+}

@@ -1,0 +1,199 @@
+{
+  "model": "gpt-image-2",
+  "round_limit": 25,
+  "previous_pilot_calls": 5,
+  "round_attempts": 25,
+  "returned": 9,
+  "attempts": [
+    {
+      "slot": 1,
+      "requested": "06-glass",
+      "result": "no returned image"
+    },
+    {
+      "slot": 2,
+      "requested": "07-threshold",
+      "result": "200"
+    },
+    {
+      "slot": 3,
+      "requested": "08-bench",
+      "result": "200"
+    },
+    {
+      "slot": 4,
+      "requested": "09-level",
+      "result": "no returned image"
+    },
+    {
+      "slot": 5,
+      "requested": "10-swimmer",
+      "result": "200"
+    },
+    {
+      "slot": 6,
+      "requested": "11-measure",
+      "result": "200"
+    },
+    {
+      "slot": 7,
+      "requested": "12-retort",
+      "result": "200"
+    },
+    {
+      "slot": 8,
+      "requested": "13-dial",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 9,
+      "requested": "14-notebook",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 10,
+      "requested": "15-shoes",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 11,
+      "requested": "16-run",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 12,
+      "requested": "17-tear",
+      "result": "200"
+    },
+    {
+      "slot": 13,
+      "requested": "18-listen",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 14,
+      "requested": "19-leaving",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 15,
+      "requested": "20-bag",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 16,
+      "requested": "21-ring",
+      "result": "200"
+    },
+    {
+      "slot": 17,
+      "requested": "06-glass",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 18,
+      "requested": "09-level",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 19,
+      "requested": "22-table",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 20,
+      "requested": "23-backwalk",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 21,
+      "requested": "24-trip",
+      "result": "ConnectError"
+    },
+    {
+      "slot": 22,
+      "requested": "06-glass",
+      "result": "ConnectError [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)"
+    },
+    {
+      "slot": 23,
+      "requested": "19-leaving",
+      "result": "ConnectError [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)"
+    },
+    {
+      "slot": 24,
+      "requested": "25-lids",
+      "result": "200"
+    },
+    {
+      "slot": 25,
+      "requested": "26-lean",
+      "result": "200"
+    }
+  ],
+  "art": {
+    "07-threshold": {
+      "sha256": "2d88a9a471556b8b25e3b4c3cff1b82087015ae6c6bb0009f4bc1350db611e04",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "08-bench": {
+      "sha256": "bc36b8a33b5d786af07c3a188b9dc6d147bf275921cc82bad44512f972e24aa8",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "10-swimmer": {
+      "sha256": "00ce2cf9a972ebef1b2e51ff70be8f187b201c9dc76d459a788283f9c8a0d666",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "11-measure": {
+      "sha256": "6aef61a8eb06cff611abcfe69b31bf11fc43bab6dcab351c385f5264ad9b0517",
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    "12-retort": {
+      "sha256": "75aaf9ba208aaf4e2a58ba840fe92d94861877f3033443d4813234b520ddc032",
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    "17-tear": {
+      "sha256": "70cffa3c0bb29bbf84ef6baa732b838c08dba2a38763a847e178c31837ce99c8",
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    "21-ring": {
+      "sha256": "f0407288642dbee3bb1966eb6a759a732664deb9e32b1dd9eada3d1924311680",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "25-lids": {
+      "sha256": "25a96f9641e14f77383f6eaf572abab452a66af267229b1d560169a16f4e3f50",
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    "26-lean": {
+      "sha256": "43c1fa22099f1ee78e91cf7d1025aa5227874c12fd00b5c1a29fb9ee2d107ea1",
+      "size": [
+        1774,
+        887
+      ]
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "model": "gpt-image-2",
+  "limit": 25,
+  "dispatches": 11,
+  "returned": 10,
+  "selection": {
+    "arch": "arch-c",
+    "pane": "pane-b",
+    "lid": "lid-b",
+    "threshold": "threshold-b",
+    "cuff": "cuff"
+  },
+  "attempts": [
+    {
+      "name": "arch",
+      "shot": "arch",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "94f7ca1a8d491cb8a1338eb8b2d4e53efdd0f0206896d4a94f1e38058b22b4b9",
+      "ref_sha256": "e87885c97d11b48d7812b23a98928584dcd6c3a82741a059f88dbd1b60d3d980",
+      "seconds": 39,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "208bfee6f4e6bacbf1d61e174ca885f7790abe8c13eff7bf486e31a4f41a9d9b"
+    },
+    {
+      "name": "pane",
+      "shot": "pane",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "14446b838421b80d3d3fdf30e8d53c6aede5dedb5f4f8e42d23692733de44aad",
+      "ref_sha256": "bed6cd4a1c2823faf5d1c3ab0c00b67d8709d45f76f26f60fc01acb99d27d9b9",
+      "seconds": 32.95,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "47e6f3f6cc0042272277e0cdb92a99caaee80678b89fbdd897ccb3c1b6148452"
+    },
+    {
+      "name": "lid",
+      "shot": "lid",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "30400e17681e0af047326fb7fc89825645caca3527e4ec3249350ee4b6bdae98",
+      "ref_sha256": "bed6cd4a1c2823faf5d1c3ab0c00b67d8709d45f76f26f60fc01acb99d27d9b9",
+      "seconds": 42.72,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "9231958484af0090444c19c3478be2363c5d6f8cc5a31afb19a75d443b4b9752"
+    },
+    {
+      "name": "threshold",
+      "shot": "threshold",
+      "dispatches": 2,
+      "status": "returned",
+      "prompt_sha256": "3a7ee909925e24fab063d72c2e5e80fed0d432dfac4d6b52d3f2770710d8342d",
+      "ref_sha256": "e87885c97d11b48d7812b23a98928584dcd6c3a82741a059f88dbd1b60d3d980",
+      "seconds": 47.45,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c2715d4c359e42f91ced7f00b7190c1e16ddc1c894358d381bc6f7d2cebae3ce"
+    },
+    {
+      "name": "cuff",
+      "shot": "cuff",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "390edfcfb905d122ada4d8f2018d9ef12e7a85192c5247baa27d019610fdc76f",
+      "ref_sha256": "bed6cd4a1c2823faf5d1c3ab0c00b67d8709d45f76f26f60fc01acb99d27d9b9",
+      "seconds": 44.88,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c04320d9761340ec72b3097361b5f4e8e8b08f1505bd544ac7d93f5313ff22ce"
+    },
+    {
+      "name": "arch-b",
+      "shot": "arch",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "3b1170a476a5523974c94bd0af32a9ae62c5127bcfae986253d83b9ff3ac202a",
+      "ref_sha256": "43bd118ccc177870d923e9bc3fa992426f2d30ee2985ab38c10d138412a654a2",
+      "seconds": 47.8,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b8409d2faf5e4dadd8ee84ba37f7b2e1c78d6ecc0be40b118de526662710c9a5"
+    },
+    {
+      "name": "lid-b",
+      "shot": "lid",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "7ca5c4dce35e162c641848b0a1c57e6dbea4eece2a29f845f1917668a0bb661a",
+      "ref_sha256": "a0c249b4e9d94130d545721d47eed8cddc710868ad77980e3e6b1ed877e1732f",
+      "seconds": 43.01,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "a7a35fdb5001420bbc83abf933588cac33e4345d80f953688f55ce900ed8abbf"
+    },
+    {
+      "name": "threshold-b",
+      "shot": "threshold",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "40628e1053b9997e88f234e0470312317d661ce726b221fc5ecdfe3b23bb8443",
+      "ref_sha256": "f2caff23c775fbf80712b1cc082540e4037f7525e5e5dd29b95d0b17e54b73cd",
+      "seconds": 52.08,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0be3dae62807f0be9f2454ca0ae21b9b2b17d65459a3a7297ff56c7eb19e3164"
+    },
+    {
+      "name": "pane-b",
+      "shot": "pane",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "a7247ad5229af7dc2d5e42f7940356bacf292e71c2c2af0b1cef71ee8e13e521",
+      "ref_sha256": "bed6cd4a1c2823faf5d1c3ab0c00b67d8709d45f76f26f60fc01acb99d27d9b9",
+      "seconds": 44.23,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "de5cda14a3ed5b1a46bffad4b5b71fea71a2dbbac9515c00ab2f956a92ba3724"
+    },
+    {
+      "name": "arch-c",
+      "shot": "arch",
+      "dispatches": 1,
+      "status": "returned",
+      "prompt_sha256": "0a17f494e76b2ffdc49419116231c67df7ee14fb35f6a2829b4d476060cf024b",
+      "ref_sha256": "bed6cd4a1c2823faf5d1c3ab0c00b67d8709d45f76f26f60fc01acb99d27d9b9",
+      "seconds": 36.01,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "593d97a91382a23ce45e6248649ee29cbb94b99bccc36ae671b6d10f9810af6b"
+    }
+  ],
+  "distribution": "4 principal exposures plus separately registered near sleeve. SDK retries counted as outbound POSTs even when the later attempt succeeded."
+}

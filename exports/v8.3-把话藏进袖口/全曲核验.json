@@ -1,0 +1,195 @@
+{
+  "version": "8.3",
+  "art": {
+    "assets": 5,
+    "dispatches": 13,
+    "returned": 13,
+    "old_thread_ranges_fully_replaced": {
+      "31.18": [
+        1871,
+        2202
+      ],
+      "63.35": [
+        3801,
+        3990
+      ],
+      "66.49": [
+        3990,
+        4155
+      ],
+      "112.23": [
+        6734,
+        6915
+      ],
+      "168.93": [
+        10136,
+        10287
+      ]
+    }
+  },
+  "master": {
+    "sha256": "bc3ce7f8678ec2cf6aad018f35a8f32a2d87c5f3c10f5d6c2c59ee959d119725",
+    "frames": 15823,
+    "video_seconds": 263.716016,
+    "audio_seconds": 263.704,
+    "raster": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "all_pts_on_grid": true,
+    "full_decode": true,
+    "smart_gop_ranges": [
+      [
+        1800,
+        2280
+      ],
+      [
+        3720,
+        4200
+      ],
+      [
+        6720,
+        6960
+      ],
+      [
+        10080,
+        10320
+      ],
+      [
+        13920,
+        14280
+      ],
+      [
+        15000,
+        15600
+      ]
+    ],
+    "unchanged_video_packets": 13423,
+    "reencoded_frames": 2400,
+    "identical_AAC_packets": 12363,
+    "audio_sha256": "f740a577310bba81a457532c7edbccacdf7f95195c057c5ce5c46cd92d80e679",
+    "chapter_count": 26
+  },
+  "pictures": {
+    "changed_shots": {
+      "zero": {
+        "left_type_MAE": 0.2435,
+        "right_picture_MAE": 20.9694
+      },
+      "name": {
+        "left_type_MAE": 0.0046,
+        "right_picture_MAE": 18.6758
+      },
+      "drop": {
+        "left_type_MAE": 0.2885,
+        "right_picture_MAE": 16.0804
+      },
+      "listen": {
+        "left_type_MAE": 0.2845,
+        "right_picture_MAE": 17.7963
+      },
+      "drawer": {
+        "left_type_MAE": 1.348,
+        "right_picture_MAE": 30.1718
+      }
+    },
+    "protected_decoded_MAE": {
+      "46.42": 0.0,
+      "60.78": 0.0,
+      "63.18": 0.43821,
+      "86.42": 0.0,
+      "137.52": 0.0,
+      "157.94": 0.0,
+      "190.0": 0.0,
+      "218.91": 0.0
+    },
+    "registered_motion": {
+      "animal_x_on_registered_768px_cel": [
+        362.51,
+        386.18
+      ],
+      "pipette_bottom_y_and_visible_air_gap": [
+        [
+          407,
+          23
+        ],
+        [
+          420,
+          11
+        ]
+      ],
+      "pencil": 22.0074,
+      "blank_name_line": 1.818,
+      "wet_hair_reflection": 4.6141,
+      "stationary_ear": 1.0206,
+      "ruler_light": 5.4644,
+      "drawer_wall": 1.1626
+    }
+  },
+  "lyrics": {
+    "rows": 63,
+    "groups": 170,
+    "restored_reprise": 85.904
+  },
+  "reel": {
+    "sha256": "dce4f58b4be04fe90b4255b956a34ca3e953767f906aaffd5dc437846ce367be",
+    "frames": 1356,
+    "video_seconds": 22.6,
+    "audio_seconds": 22.6,
+    "raster": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "all_pts_on_grid": true,
+    "full_decode": true,
+    "five_joins": [
+      {
+        "shot": "zero",
+        "start_mid_end_picture_MAE": [
+          0.2798,
+          0.2391,
+          0.2707
+        ],
+        "audio_correlation": 0.999345
+      },
+      {
+        "shot": "name",
+        "start_mid_end_picture_MAE": [
+          0.3008,
+          0.2966,
+          0.2586
+        ],
+        "audio_correlation": 0.99933
+      },
+      {
+        "shot": "drop",
+        "start_mid_end_picture_MAE": [
+          0.2031,
+          0.1572,
+          0.091
+        ],
+        "audio_correlation": 0.999601
+      },
+      {
+        "shot": "listen",
+        "start_mid_end_picture_MAE": [
+          0.3166,
+          0.3264,
+          0.2142
+        ],
+        "audio_correlation": 0.999468
+      },
+      {
+        "shot": "drawer",
+        "start_mid_end_picture_MAE": [
+          0.248,
+          0.1582,
+          0.1494
+        ],
+        "audio_correlation": 0.999585
+      }
+    ]
+  }
+}

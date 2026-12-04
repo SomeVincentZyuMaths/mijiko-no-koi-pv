@@ -1,0 +1,35 @@
+{
+  "source_seconds": [
+    [
+      94,
+      97
+    ],
+    [
+      104.5,
+      108.5
+    ],
+    [
+      245,
+      248
+    ]
+  ],
+  "image_requests": 0,
+  "audio_wave_peak_range": [
+    0.0,
+    0.9437711141066799
+  ],
+  "outputs": [
+    {
+      "file": "A-圆头频谱.mp4",
+      "frames": 600,
+      "audio_seconds": 10,
+      "sha256": "12f0f87c6ed565786588fd9cd67c7ecc50db255fcbe070c21d11d2ceef1ef0c5"
+    },
+    {
+      "file": "B-分段电平.mp4",
+      "frames": 600,
+      "audio_seconds": 10,
+      "sha256": "4674eecaa897242147494e1e9dbb830fd3200b1ffad2e8c059f9931e2fbf4249"
+    }
+  ]
+}

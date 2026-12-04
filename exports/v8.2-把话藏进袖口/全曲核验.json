@@ -1,0 +1,134 @@
+{
+  "version": "8.2",
+  "typography": {
+    "rows": 63,
+    "groups": 170,
+    "max_text_x": 788.0,
+    "crossline_groups": [
+      [
+        40,
+        1,
+        0
+      ],
+      [
+        46,
+        0,
+        0
+      ]
+    ],
+    "shared_translation_handoffs": 2,
+    "largest_single_frame_colour_weight_delta": 0.46396,
+    "reprise": 85.904,
+    "cards": 7
+  },
+  "scene_checks": {
+    "unlettered_exact_frames": {
+      "60.44": 174,
+      "177.54": 2400
+    },
+    "door_frames": 180,
+    "door_opaque_seam_pixels": 15938175,
+    "door_max_channel_error": 0,
+    "still_upper_window_max_change": 0,
+    "reflected_window_mean_change": 11.6582
+  },
+  "master": {
+    "sha256": "80a28861b792f0d480a0bcaa42671f64ce6f8293d203e116f337614eb16abef6",
+    "v81_sha256": "2dea16409281f9df31b2dc533c961337a74315846d97f0870de6341f1fb3ed08",
+    "frames": 15823,
+    "raster": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "audio_seconds": 263.704,
+    "video_seconds": 263.716016,
+    "full_decode": true,
+    "identical_AAC_packets": 12363,
+    "audio_sha256": "f740a577310bba81a457532c7edbccacdf7f95195c057c5ce5c46cd92d80e679",
+    "chapter_count": 22,
+    "encoded_underline_lengths": {
+      "ja": [
+        {
+          "t": 0.3791,
+          "pixels": 117
+        },
+        {
+          "t": 0.6085,
+          "pixels": 266
+        },
+        {
+          "t": 0.8379,
+          "pixels": 396
+        }
+      ],
+      "romaji": [
+        {
+          "t": 0.3791,
+          "pixels": 65
+        },
+        {
+          "t": 0.6085,
+          "pixels": 147
+        },
+        {
+          "t": 0.8379,
+          "pixels": 219
+        }
+      ]
+    },
+    "decoded_image_difference": {
+      "arch": 20.145,
+      "pane": 10.6444,
+      "lid": 23.0256,
+      "threshold": 7.285
+    }
+  },
+  "comparison": {
+    "frames": 1581,
+    "seconds": 26.35,
+    "sha256": "dc0fdaf575b325a3ff1c588a2ae81e90f21d45bd8a7afad8984a871c83ef505a",
+    "decoded_sync_pair_errors": [
+      [
+        0.4719,
+        0.5062
+      ],
+      [
+        0.3496,
+        0.4706
+      ],
+      [
+        0.6147,
+        0.5733
+      ],
+      [
+        0.4918,
+        0.5332
+      ],
+      [
+        0.3469,
+        0.4022
+      ]
+    ],
+    "excerpt_audio_correlations": [
+      0.999057,
+      0.999362,
+      0.999427,
+      0.999433,
+      0.999661
+    ]
+  },
+  "generation": {
+    "model": "gpt-image-2",
+    "limit": 25,
+    "dispatches": 11,
+    "returned": 10,
+    "selection": {
+      "arch": "arch-c",
+      "pane": "pane-b",
+      "lid": "lid-b",
+      "threshold": "threshold-b",
+      "cuff": "cuff"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "source_seconds": [
+    [
+      94,
+      97
+    ],
+    [
+      104.5,
+      108.5
+    ],
+    [
+      245,
+      248
+    ]
+  ],
+  "image_requests": 0,
+  "audio_wave_peak_range": [
+    0.0,
+    0.9838983329119821
+  ],
+  "outputs": [
+    {
+      "file": "V8.4 样片 - 下方声纹.mp4",
+      "frames": 600,
+      "audio_seconds": 10,
+      "sha256": "7196e22d10e811cfb436bad74752c118e0de073ef90ee5573327b215c9457a0e"
+    },
+    {
+      "file": "V8.4 样片 - 上方声纹.mp4",
+      "frames": 600,
+      "audio_seconds": 10,
+      "sha256": "7152938ff030edd9ace41a34d76f8c135ab74f4b3642971e359c2434a489346a"
+    }
+  ]
+}
